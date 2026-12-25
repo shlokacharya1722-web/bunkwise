@@ -1,0 +1,18 @@
+{
+  "name": "BunkWise — Attendance Tracker & Bunk Forecaster",
+  "short_name": "BunkWise",
+  "description": "Skip classes without the shortage. One-tap attendance logging, safe-bunk math, and holiday planning for college students.",
+  "start_url": "/dashboard",
+  "display": "standalone",
+  "background_color": "#f8fafc",
+  "theme_color": "#0f766e",
+  "orientation": "portrait-primary",
+  "icons": [
+    {
+      "src": "/icons/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
